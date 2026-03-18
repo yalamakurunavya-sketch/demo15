@@ -1,0 +1,17 @@
+body{
+    margin: 30px;
+    background-color: white;
+    color: black;
+}
+.container{
+    display: flex;
+    gap: 80px;
+}
+p{
+    font-size: 25px;
+}
+img{
+    width: 400px;
+    height: 400px;
+    padding: 30px;
+}
